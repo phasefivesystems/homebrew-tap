@@ -1,26 +1,26 @@
 class JumpCliAlpha < Formula
   desc "CLI tool and MCP server for Jump Desktop remote control"
   homepage "https://jumpdesktop.com"
-  version "10.18.30"
+  version "10.18.38"
   license :cannot_represent
 
   on_macos do
     if Hardware::CPU.arm?
-      url "https://jumpdesktop.com/downloads/cli/jump-cli_10.18.30_darwin_arm64.tar.gz"
-      sha256 "978312015f0764c9ceb0865208ef3d251a695302726c46fb2965905a9a36a382"
+      url "https://jumpdesktop.com/downloads/cli/jump-cli_10.18.38_darwin_arm64.tar.gz"
+      sha256 "d6101337d6d91fbb6b09b4dc0bd82642a9569cd9d9ff83cdf955ccc7969d4884"
     else
-      url "https://jumpdesktop.com/downloads/cli/jump-cli_10.18.30_darwin_amd64.tar.gz"
-      sha256 "1d8b497cc61360ebc8c819257ffe0aa2ebc9820b5e6b73ec0c70bd73343033d0"
+      url "https://jumpdesktop.com/downloads/cli/jump-cli_10.18.38_darwin_amd64.tar.gz"
+      sha256 "194d22b5c941e7efe061e59a01c923d0595402fc8b787428056f1e2fc5965cbd"
     end
   end
 
   on_linux do
     if Hardware::CPU.arm?
-      url "https://jumpdesktop.com/downloads/cli/jump-cli_10.18.30_linux_arm64.tar.gz"
-      sha256 "55fa021416405861cb994cdf922bdd9130e883fcc2708f637df82a075acbbe53"
+      url "https://jumpdesktop.com/downloads/cli/jump-cli_10.18.38_linux_arm64.tar.gz"
+      sha256 "d310e9f677d72cde90d73266e5c496f04f85e18a4d61b4fa2f257339525cc7cf"
     else
-      url "https://jumpdesktop.com/downloads/cli/jump-cli_10.18.30_linux_amd64.tar.gz"
-      sha256 "cc5f2912965d72957d4711b8ab49bb48e00e13b5d0ab0d1ec56150b6e3a07648"
+      url "https://jumpdesktop.com/downloads/cli/jump-cli_10.18.38_linux_amd64.tar.gz"
+      sha256 "56ecf0996d4fcfa40c9277996d1a1c4943fb9f094cf04f590c7540e85bbe7a99"
     end
   end
 
